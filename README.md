@@ -4,3 +4,4 @@
 <img width="539" height="360" alt="IMG-7932 (2)" src="https://github.com/user-attachments/assets/25485b98-1eea-471f-9a09-cd661605ffb1" />
 
 [![Hits](https://hits.sh/github.com/4RI-ZONA.svg?style=for-the-badge&label=views&extraCount=3&color=222939&labelColor=494c5a&logo=googlegemini)](https://hits.sh/github.com/4RI-ZONA/)[![Hits](https://hits.sh/github.com/4RI-ZONA.svg?style=for-the-badge&label=stars&extraCount=4&color=242239&labelColor=b7bebf&logo=googlegemini)](https://hits.sh/github.com/4RI-ZONA/)
+
