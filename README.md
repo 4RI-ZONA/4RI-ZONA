@@ -2,5 +2,5 @@
 <img width="800" height="315" alt="image-a516-gradientmap pro" src="https://github.com/user-attachments/assets/210a3c67-d8fb-4ec1-a16b-00976dbfef08" />
 <div align="center">
 <img width="539" height="360" alt="IMG-7932 (2)" src="https://github.com/user-attachments/assets/25485b98-1eea-471f-9a09-cd661605ffb1" />
-  
-# Work In Process
+
+[![Hits](https://hits.sh/github.com/4RI-ZONA.svg?style=for-the-badge&label=views&extraCount=4&color=222c39&logo=googlegemini)](https://hits.sh/github.com/4RI-ZONA/) [![Hits](https://hits.sh/github.com/4RI-ZONA.svg?style=for-the-badge&label=stars&extraCount=4&color=242239&labelColor=b7bebf&logo=googlegemini)](https://hits.sh/github.com/4RI-ZONA/)
