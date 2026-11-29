@@ -12,3 +12,14 @@
 
 <img width="1075" height="325" alt="image-0a78-gradientmap pro" src="https://github.com/user-attachments/assets/2e8f519b-e0e6-463d-bba4-a96a24904f4e" />
 
+
+
+
+
+
+
+
+https://github.com/user-attachments/assets/0ecb8577-d16a-4101-ba10-34ea891ef595
+
+
+
